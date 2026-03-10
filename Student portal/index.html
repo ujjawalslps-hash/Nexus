@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexus | Student Ecosystem</title>
+    <link rel="stylesheet" href="style.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+    <div class="app-container">
+        <nav class="glass-sidebar">
+            <div class="brand">
+                <div class="logo-hex"><i class='bx bxl-codepen'></i></div>
+                <span>NEXUS</span>
+            </div>
+            <ul class="nav-links">
+                <li class="active"><i class='bx bxs-dashboard'></i></li>
+                <li><i class='bx bxs-user-rectangle'></i></li>
+                <li><i class='bx bxs-graduation'></i></li>
+                <li><i class='bx bxs-message-square-dots'></i></li>
+                <li><i class='bx bxs-bolt-circle'></i></li>
+            </ul>
+            <div class="logout"><i class='bx bx-log-out'></i></div>
+        </nav>
+
+        <main class="workspace">
+            <header class="top-bar">
+                <div class="search-box">
+                    <i class='bx bx-search'></i>
+                    <input type="text" placeholder="Search courses, teachers...">
+                </div>
+                <div class="header-actions">
+                    <i class='bx bxs-bell-ring notification'></i>
+                    <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&h=100&fit=crop" class="top-avatar">
+                </div>
+            </header>
+
+            <div class="grid-layout">
+                <div class="left-col">
+                    <div class="glass-card hero-card">
+                        <div class="hero-text">
+                            <h2>Hello, Alex!</h2>
+                            <p>You've completed <strong>82%</strong> of your weekly goals. Keep the streak alive!</p>
+                            <button class="btn-primary">View Schedule</button>
+                        </div>
+                        <img src="https://ouch-cdn2.icons8.com/6N-mO7qYhZ0pY2qV5mZ9Y9qV5mZ9Y9qV5mZ9Y9qV5mZ9Y/rs:fit:256:256/czM6Ly9pY29uczgu/b3VjaC1wcm9kLnN0/b3JhZ2UvMzE4Y2Y0/YTMtYmZjZC00M2I1/LWEyYmYtYmNjZjZk/Yjg5ZDAwLnBuZw.png" class="hero-img">
+                    </div>
+
+                    <div class="section-title">Enrolled Subjects</div>
+                    <div class="subjects-grid" id="subjects-container">
+                        </div>
+                </div>
+
+                <div class="right-col">
+                    <div class="glass-card teacher-widget">
+                        <h3>Assigned Mentor</h3>
+                        <div class="mentor-profile">
+                            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=100&h=100&fit=crop" class="mentor-img">
+                            <h4>Prof. Elena Vance</h4>
+                            <p>Cybersecurity Expert</p>
+                        </div>
+                        <div class="mentor-stats">
+                            <div class="m-stat"><span>Rating</span><strong>4.9</strong></div>
+                            <div class="m-stat"><span>Exp.</span><strong>12y</strong></div>
+                        </div>
+                        <button class="btn-outline">Schedule Meeting</button>
+                    </div>
+
+                    <div class="glass-card attendance-widget">
+                        <h3>Attendance Flux</h3>
+                        <div class="circular-progress">
+                            <div class="inner-circle">88%</div>
+                        </div>
+                        <p class="status-msg">Stable attendance. You can miss 2 more classes safely.</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="scrip.js"></script>
+</body>
+</html>
+<section class="performance-section">
+    <div class="section-header">
+        <h3>Performance Trend</h3>
+        <select class="glass-select">
+            <option>Semester 1</option>
+            <option>Semester 2</option>
+        </select>
+    </div>
+    <div class="glass-card chart-container">
+        <div class="bar-chart">
+            <div class="bar" style="--h: 60%" data-label="Mon"></div>
+            <div class="bar" style="--h: 85%" data-label="Tue"></div>
+            <div class="bar" style="--h: 40%" data-label="Wed"></div>
+            <div class="bar" style="--h: 95%" data-label="Thu"></div>
+            <div class="bar" style="--h: 70%" data-label="Fri"></div>
+        </div>
+    </div>
+</section>
+
+<div class="glass-card schedule-widget">
+    <h3>Today's Schedule</h3>
+    <div class="timeline">
+        <div class="time-item active">
+            <span class="time">09:00</span>
+            <div class="task">
+                <p>Advanced AI</p>
+                <small>Hall A • Dr. Vance</small>
+            </div>
+        </div>
+        <div class="time-item">
+            <span class="time">11:30</span>
+            <div class="task">
+                <p>Ethics in Tech</p>
+                <small>Room 202 • Prof. Aris</small>
+            </div>
+        </div>
+    </div>
+</div>
